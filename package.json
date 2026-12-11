@@ -8,5 +8,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/getnothing/website.git"
+  },
+  "devDependencies": {
+    "@getnothing/docs": "^0.1.4"
   }
 }
