@@ -2,8 +2,11 @@
   "name": "@getnothing/website",
   "version": "0.0.0",
   "private": true,
-  "description": "The nothing ui documentation site: component pages, themes, Theme Builder and icon catalogue.",
+  "description": "The getnothing org landing, built with @getnothing/docs.",
   "license": "MIT",
   "type": "module",
-  "repository": { "type": "git", "url": "git+https://github.com/getnothing/website.git" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getnothing/website.git"
+  }
 }
