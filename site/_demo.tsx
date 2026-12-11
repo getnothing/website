@@ -119,7 +119,7 @@ export default function Demo() {
         {current && (
           <div data-nd-part="4">
             <Button asChild>
-              <a href={`https://getnothing.github.io/${current.id}/`}>
+              <a href={`https://${current.id}.getnothing.dev/`}>
                 Open the {current.name} manual
               </a>
             </Button>

@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "description": "The getnothing org landing, built with @getnothing/docs.",
+  "homepage": "https://getnothing.dev/",
   "license": "MIT",
   "type": "module",
   "repository": {
