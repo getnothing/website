@@ -3,7 +3,7 @@
   <h1>getnothing website</h1>
   <p><strong>The getnothing org landing.</strong></p>
   <p>What getnothing is and every project it ships, built with @getnothing/docs.</p>
-  <p><a href="https://getnothing.github.io/website/">Website</a> · <a href="https://getnothing.github.io/website/">Docs</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
+  <p><a href="https://getnothing.github.io/monorepo/">Website</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-44474a)](LICENSE)
 [![Built by AI](https://img.shields.io/badge/built%20by-AI%20agents-8ccfe8)](#-built-by-ai)
@@ -12,7 +12,7 @@
 
 > [!NOTE]
 > In development: the landing moves here from the monorepo once
-> [@getnothing/docs](https://github.com/getnothing) ships. Meanwhile it lives at
+> [@getnothing/docs](https://github.com/getnothing/docs) ships. Meanwhile it lives at
 > [getnothing.github.io/monorepo](https://getnothing.github.io/monorepo/).
 
 ## 📖 Table of Contents
@@ -32,20 +32,14 @@ config, docs, storybook…) with its one-line description, status, version and l
 
 ## 🛠️ Build from source
 
-This repository is the `apps/website` submodule of [getnothing/monorepo](https://github.com/getnothing/monorepo); work
-from the monorepo root (Node 26, pnpm 12).
-
-```sh
-git clone https://github.com/getnothing/monorepo.git getnothing && cd getnothing
-git submodule update --init apps/website
-pnpm install
-pnpm --filter @getnothing/website build
-```
+Nothing to build yet: the site gets its `docs.config.ts` and build script when it moves onto
+`@getnothing/docs`. It will then build from the monorepo root with
+`pnpm --filter @getnothing/docs exec nothing-docs build --root apps/website`.
 
 ## 🤖 Built by AI
 
 The website is written by AI coding agents ([Claude Code](https://claude.com/claude-code)) directed and reviewed by the
-getnothing maintainer. Every change goes through a pull request, tests and CI.
+getnothing maintainer. Every change goes through a pull request.
 
 ## 🤝 Contributing
 
