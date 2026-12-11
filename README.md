@@ -3,7 +3,7 @@
   <h1>getnothing website</h1>
   <p><strong>The getnothing org landing.</strong></p>
   <p>What getnothing is and every project it ships, built with @getnothing/docs.</p>
-  <p><a href="https://getnothing.github.io/monorepo/">Website</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
+  <p><a href="https://getnothing.github.io/website/">Website</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-44474a)](LICENSE)
 [![Built by AI](https://img.shields.io/badge/built%20by-AI%20agents-8ccfe8)](#-built-by-ai)
@@ -11,9 +11,8 @@
 </div>
 
 > [!NOTE]
-> In development: the landing moves here from the monorepo once
-> [@getnothing/docs](https://github.com/getnothing/docs) ships. Meanwhile it lives at
-> [getnothing.github.io/monorepo](https://getnothing.github.io/monorepo/).
+> Live at [getnothing.github.io/website](https://getnothing.github.io/website/), built with
+> [@getnothing/docs](https://getnothing.github.io/docs/). The old address, getnothing.github.io/monorepo, redirects here.
 
 ## 📖 Table of Contents
 
@@ -32,9 +31,18 @@ config, docs, storybook…) with its one-line description, status, version and l
 
 ## 🛠️ Build from source
 
-Nothing to build yet: the site gets its `docs.config.ts` and build script when it moves onto
-`@getnothing/docs`. It will then build from the monorepo root with
-`pnpm --filter @getnothing/docs exec nothing-docs build --root apps/website`.
+The site is `docs.config.ts` alone. From the monorepo root, with the projects checked out (their versions come from
+their `package.json`):
+
+```sh
+pnpm install
+pnpm --filter @getnothing/docs build
+pnpm --filter @getnothing/docs exec nothing-docs dev --root ../../apps/website
+pnpm --filter @getnothing/docs exec nothing-docs build --root ../../apps/website --out ../../apps/website/dist/site
+```
+
+`.github/workflows/pages.yml` publishes it on every push to `main`, daily (so the listed versions follow releases) and
+on demand.
 
 ## 🤖 Built by AI
 

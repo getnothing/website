@@ -1,0 +1,20 @@
+name: Pages
+# The org landing, built by @getnothing/docs from docs.config.ts: rebuilt on every push, daily and on demand, from the
+# latest main of every project, so the versions it lists follow their releases.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  pages:
+    uses: getnothing/config/.github/workflows/package-pages.yml@main
+    with:
+      path: apps/website
+      filter: '@getnothing/website'
+      docs: true
