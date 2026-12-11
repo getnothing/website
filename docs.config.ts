@@ -50,7 +50,7 @@ export default {
     actions: [
       {
         label: "Start with nothing ui",
-        href: "https://getnothing.github.io/ui/getting-started/",
+        href: "https://ui.getnothing.dev/getting-started/",
         variant: "primary",
       },
       {
@@ -61,7 +61,7 @@ export default {
     ],
   },
   nav: [
-    { label: "nothing ui", href: "https://getnothing.github.io/ui/" },
+    { label: "nothing ui", href: "https://ui.getnothing.dev/" },
     { label: "GitHub", href: "https://github.com/getnothing" },
   ],
 } satisfies DocsConfig;

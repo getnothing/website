@@ -3,7 +3,7 @@
   <h1>getnothing website</h1>
   <p><strong>The getnothing org landing.</strong></p>
   <p>What getnothing is and every project it ships, built with @getnothing/docs.</p>
-  <p><a href="https://getnothing.github.io/website/">Website</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
+  <p><a href="https://getnothing.dev/">Website</a> · <a href="https://github.com/getnothing/website/commits/main">Changelog</a></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-44474a)](LICENSE)
 [![Built by AI](https://img.shields.io/badge/built%20by-AI%20agents-8ccfe8)](#-built-by-ai)
@@ -13,8 +13,8 @@
 <p align="center"><img src=".github/assets/hero.webp" width="860" alt="The getnothing landing: the title, two buttons, and every project as a card with its description, version and repository link, grouped as Libraries and Tools" /></p>
 
 > [!NOTE]
-> Live at [getnothing.github.io/website](https://getnothing.github.io/website/), built with
-> [@getnothing/docs](https://getnothing.github.io/docs/). The old address, getnothing.github.io/monorepo, redirects here.
+> Live at [getnothing.dev](https://getnothing.dev/), built with
+> [@getnothing/docs](https://docs.getnothing.dev/). The old GitHub Pages addresses of the landing redirect here.
 
 ## 📖 Table of Contents
 
