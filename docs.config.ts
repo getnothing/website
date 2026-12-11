@@ -67,6 +67,9 @@ export default {
   title: "getnothing",
   tagline:
     "Open-source libraries to go from idea to product: a design system, icons, tooling and agents that know them.",
+  seo: {
+    title: "getnothing — open-source libraries from idea to product",
+  },
   repo: "getnothing/website",
   contentDir: false,
   home: {
@@ -82,6 +85,9 @@ export default {
     fr: {
       tagline:
         "Des bibliothèques open source pour passer de l’idée au produit : un design system, des icônes, des outils et des agents qui les connaissent.",
+      seo: {
+        title: "getnothing — bibliothèques open source, de l’idée au produit",
+      },
       nav: translate(nav, [{ href: "https://ui.getnothing.dev/fr/" }, {}]),
       home: {
         actions: translate(actions, [
@@ -115,6 +121,9 @@ export default {
     es: {
       tagline:
         "Bibliotecas de código abierto para pasar de la idea al producto: un sistema de diseño, iconos, herramientas y agentes que los conocen.",
+      seo: {
+        title: "getnothing — código abierto, de la idea al producto",
+      },
       nav: translate(nav, [{ href: "https://ui.getnothing.dev/es/" }, {}]),
       home: {
         actions: translate(actions, [
