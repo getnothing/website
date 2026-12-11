@@ -10,6 +10,8 @@
 
 </div>
 
+<p align="center"><img src=".github/assets/hero.webp" width="860" alt="The getnothing landing: the title, two buttons, and every project as a card with its description, version and repository link, grouped as Libraries and Tools" /></p>
+
 > [!NOTE]
 > Live at [getnothing.github.io/website](https://getnothing.github.io/website/), built with
 > [@getnothing/docs](https://getnothing.github.io/docs/). The old address, getnothing.github.io/monorepo, redirects here.
