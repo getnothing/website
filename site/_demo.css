@@ -1,0 +1,88 @@
+@layer nothing.docs {
+  .web-demo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--nt-space-4);
+  }
+
+  .web-demo-channels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--nt-space-2);
+  }
+
+  .web-demo-swatch {
+    width: 0.75rem;
+    height: 0.75rem;
+    flex: none;
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--nt-foreground) 25%, transparent);
+  }
+
+  .web-demo-screen {
+    display: grid;
+    min-height: 10rem;
+    align-content: center;
+    gap: var(--nt-space-2);
+    padding: var(--nt-space-6);
+    border-radius: var(--nt-radius-surface);
+    background: var(--nd-accent);
+    color: var(--nd-accent-ink);
+    transition:
+      background-color 360ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 360ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .web-demo-screen p {
+    margin: 0;
+  }
+
+  .web-demo-name {
+    font-family: var(--nt-font-family-display);
+    font-size: clamp(var(--nt-text-2xl), 4vw, var(--nt-text-4xl));
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  .web-demo-line {
+    font-size: var(--nt-text-lg);
+  }
+
+  .web-demo-install {
+    justify-self: start;
+    margin-top: var(--nt-space-2);
+    padding: var(--nt-space-1-5) var(--nt-space-3);
+    border-radius: var(--nt-radius-control);
+    background: color-mix(in oklab, var(--nd-accent-ink) 12%, transparent);
+    font-family: var(--nt-font-family-mono);
+    font-size: var(--nt-text-sm);
+    font-variation-settings: "MONO" 1;
+    overflow-wrap: anywhere;
+  }
+
+  .web-demo-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--nt-space-3);
+  }
+
+  .web-demo .nd-readout {
+    margin: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .web-demo-screen {
+      transition: none;
+    }
+  }
+}
+
+@layer nothing.docs {
+  .web-demo .nt-button[data-tone="primary"] {
+    --nt-button-solid: var(--nd-accent);
+    --nt-button-on-solid: var(--nd-accent-ink);
+    --nt-button-solid-hover: color-mix(in oklab, var(--nd-accent) 86%, var(--nd-accent-ink));
+    --nt-button-solid-active: color-mix(in oklab, var(--nd-accent) 78%, var(--nd-accent-ink));
+  }
+}
