@@ -11,6 +11,6 @@
     "url": "git+https://github.com/getnothing/website.git"
   },
   "devDependencies": {
-    "@getnothing/docs": ">=0.2.3 <1"
+    "@getnothing/docs": ">=0.3.0 <1"
   }
 }
